@@ -62,7 +62,6 @@ export const liftGoals = [
 export const places = [
   { country: "Australia", cities: ["Melbourne"] },
   { country: "China", cities: ["Foshan", "Hefei"] },
-  { country: "Hong Kong", cities: ["Hong Kong"] },
   { country: "Japan", cities: ["Tokyo"] },
   { country: "Malaysia", cities: ["Johor Bahru"] },
   { country: "Singapore", cities: ["Singapore"] },
