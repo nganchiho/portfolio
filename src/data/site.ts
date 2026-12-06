@@ -28,10 +28,10 @@ export const hobbies = [
   { name: "coding", note: "side projects outside class" },
   { name: "cooking", note: "good food after a long day" },
   { name: "gaming", note: "how I unwind" },
-  { name: "gym", note: "lifting and staying healthy" },
+  { name: "gym and powerlifting", note: "squat, bench, deadlift, and staying healthy" },
   { name: "leetcode", note: "keeping my problem solving sharp" },
+  { name: "pc building", note: "building and fixing PCs" },
   { name: "photography", note: "cars, people, and places" },
-  { name: "powerlifting", note: "squat, bench, and deadlift" },
   { name: "rock climbing", note: "part workout, part puzzle" },
 ];
 
@@ -51,13 +51,6 @@ export const interests = [
 export const favourites = [
   { name: "game", note: "Elden Ring" },
   { name: "song", note: "Lost in Space (acoustic) by Derivakat" },
-];
-
-export const thisOrThat = [
-  { pick: "dogs", over: "cats" },
-  { pick: "coffee and tea", over: "choosing one" },
-  { pick: "mornings", over: "late nights" },
-  { pick: "city trips", over: "beach or mountains" },
 ];
 
 export const liftGoals = [

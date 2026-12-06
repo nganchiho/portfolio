@@ -1,7 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import Prompt from "../components/Prompt.astro";
-import { profile, now, hobbies, interests, favourites, thisOrThat, liftGoals, places, top, topStatus, photos } from "../data/site";
+import { profile, now, hobbies, interests, favourites, liftGoals, places, top, topStatus, photos } from "../data/site";
 
 const nav = [
   { href: "/me/", label: "~/me", match: "/me" },
@@ -68,15 +68,6 @@ const nav = [
     <ul class="kv">
       {favourites.map((f) => (
         <li><span class="kv-k">{f.name}</span><span>{f.note}</span></li>
-      ))}
-    </ul>
-  </section>
-
-  <section id="this-or-that" aria-label="This or that">
-    <Prompt cmd="cat this-or-that.txt" />
-    <ul class="kv">
-      {thisOrThat.map((t) => (
-        <li><span class="kv-k">{t.pick}</span><span class="dim">over {t.over}</span></li>
       ))}
     </ul>
   </section>
