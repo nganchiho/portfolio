@@ -24,14 +24,18 @@ export const now = {
 export const hobbies = [
   { name: "airsoft", note: "weekend games with friends" },
   { name: "archery", note: "calm and focused" },
+  { name: "basketball", note: "pickup games when I can" },
+  { name: "café hopping", note: "finding good coffee and tea spots" },
   { name: "claude prompting", note: "seeing how far a good prompt can go" },
   { name: "coding", note: "side projects outside class" },
   { name: "cooking", note: "good food after a long day" },
   { name: "gaming", note: "how I unwind" },
   { name: "gym and powerlifting", note: "squat, bench, deadlift, and staying healthy" },
   { name: "leetcode", note: "keeping my problem solving sharp" },
+  { name: "mechanical keyboards", note: "switches, keycaps, and tinkering" },
   { name: "pc building", note: "building and fixing PCs" },
   { name: "photography", note: "cars, people, and places" },
+  { name: "reading", note: "whatever catches my interest" },
   { name: "rock climbing", note: "part workout, part puzzle" },
 ];
 
