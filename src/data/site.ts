@@ -36,9 +36,16 @@ export const hobbies = [
 ];
 
 export const interests = [
+  { name: "ai", note: "where models are heading next" },
   { name: "aviation", note: "planes and everything about flight" },
+  { name: "cooking", note: "trying new recipes" },
+  { name: "cybersecurity", note: "breaches, new attacks, and how they work" },
+  { name: "esports", note: "watching the pros play" },
+  { name: "fitness", note: "training, nutrition, and recovery" },
+  { name: "food", note: "finding good places to eat" },
   { name: "motorsports", note: "what got me into building race cars" },
   { name: "music", note: "always playing in the background" },
+  { name: "travel", note: "new places and new food" },
 ];
 
 export const topStatus = "probably the healthiest engineer around: asleep by 10pm";
