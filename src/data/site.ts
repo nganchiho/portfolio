@@ -111,8 +111,8 @@ export const photos = [
   },
   {
     src: "/photos/melbourne-aerial.jpg",
-    alt: "Aerial view of Melbourne's suburbs and coastline with sunlight breaking through clouds",
-    caption: "Flying into Melbourne",
+    alt: "View from a Cessna cockpit over Melbourne's suburbs and coastline, with sunlight breaking through clouds",
+    caption: "Flying a Cessna over Melbourne",
   },
   {
     src: "/photos/melbourne-beach.jpg",
