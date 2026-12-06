@@ -53,6 +53,13 @@ export const favourites = [
   { name: "song", note: "Lost in Space (acoustic) by Derivakat" },
 ];
 
+export const thisOrThat = [
+  { pick: "dogs", over: "cats" },
+  { pick: "coffee and tea", over: "choosing one" },
+  { pick: "mornings", over: "late nights" },
+  { pick: "city trips", over: "beach or mountains" },
+];
+
 export const liftGoals = [
   { lift: "squat", target: "160 kg" },
   { lift: "bench", target: "125 kg" },
