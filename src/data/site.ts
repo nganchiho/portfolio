@@ -102,7 +102,7 @@ export const experience = [
   {
     org: "HKUST Red Bird Racing (EVRT)",
     role: "Software and electrical subteam member",
-    period: "Sep 2025 – Aug 2026",
+    period: "Jan 2026 – Aug 2026",
     points: [
       "Programmed and debugged the Vehicle Control Unit (VCU) firmware in C++, handling CAN bus communication with other vehicle systems.",
     ],
