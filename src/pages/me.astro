@@ -1,7 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import Prompt from "../components/Prompt.astro";
-import { profile, now, hobbies, interests, top, topStatus, photos } from "../data/site";
+import { profile, now, hobbies, interests, favourites, liftGoals, places, top, topStatus, photos } from "../data/site";
 
 const nav = [
   { href: "/me/", label: "~/me", match: "/me" },
@@ -59,6 +59,34 @@ const nav = [
     <ul class="hobbies">
       {interests.map((h) => (
         <li><span class="h-name">{h.name}</span><span class="dim">{h.note}</span></li>
+      ))}
+    </ul>
+  </section>
+
+  <section id="favourites" aria-label="Favourites">
+    <Prompt cmd="cat favourites.txt" />
+    <ul class="kv">
+      {favourites.map((f) => (
+        <li><span class="kv-k">{f.name}</span><span>{f.note}</span></li>
+      ))}
+    </ul>
+  </section>
+
+  <section id="goals" aria-label="Lifting goals">
+    <Prompt cmd="cat lift-goals.txt" />
+    <ul class="kv">
+      {liftGoals.map((g) => (
+        <li><span class="kv-k">{g.lift}</span><span>{g.target}</span></li>
+      ))}
+    </ul>
+    <p class="dim kv-note">targets, not PRs (yet)</p>
+  </section>
+
+  <section id="places" aria-label="Places I've been">
+    <Prompt cmd="ls ~/places" />
+    <ul class="kv">
+      {places.map((p) => (
+        <li><span class="kv-k">{p.country}</span><span>{p.cities.join(", ")}</span></li>
       ))}
     </ul>
   </section>

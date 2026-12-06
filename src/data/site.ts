@@ -48,6 +48,28 @@ export const interests = [
   { name: "travel", note: "new places and new food" },
 ];
 
+export const favourites = [
+  { name: "game", note: "Elden Ring" },
+  { name: "song", note: "Lost in Space (acoustic) by Derivakat" },
+];
+
+export const liftGoals = [
+  { lift: "squat", target: "160 kg" },
+  { lift: "bench", target: "125 kg" },
+  { lift: "deadlift", target: "180 kg" },
+];
+
+export const places = [
+  { country: "Australia", cities: ["Melbourne"] },
+  { country: "China", cities: ["Foshan", "Hefei"] },
+  { country: "Hong Kong", cities: ["Hong Kong"] },
+  { country: "Japan", cities: ["Tokyo"] },
+  { country: "Malaysia", cities: ["Johor Bahru"] },
+  { country: "Singapore", cities: ["Singapore"] },
+  { country: "Taiwan", cities: ["Kaohsiung"] },
+  { country: "Thailand", cities: ["Bangkok"] },
+];
+
 export const topStatus = "probably the healthiest engineer around: asleep by 10pm";
 
 export const top = [
