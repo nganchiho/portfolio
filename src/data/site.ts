@@ -91,6 +91,21 @@ export const photos = [
     alt: "Close-up of a blue 20×4 character LCD showing large pixel digits",
     caption: "DASH screen up close",
   },
+  {
+    src: "/photos/sky-coast.jpg",
+    alt: "Sun breaking through clouds over the sea, with a curved coastal road below",
+    caption: "Afternoon sky over the water",
+  },
+  {
+    src: "/photos/wing-clouds.jpg",
+    alt: "View of an aircraft wing above a sea of clouds at dusk",
+    caption: "Above the clouds",
+  },
+  {
+    src: "/photos/wing-sunset.jpg",
+    alt: "Orange and pink sunset seen past an aircraft wing",
+    caption: "Sunset from the window seat",
+  },
 ];
 
 export const education = [

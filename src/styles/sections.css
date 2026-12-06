@@ -66,7 +66,7 @@
 .h-name { color: var(--text); }
 .hobbies .dim { font-size: 13px; }
 
-.photos { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+.photos { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
 .photos figure { margin: 0; }
 .photos img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; border: 1px solid var(--line); border-radius: 6px; }
 .photos figure.wide { grid-column: 1 / -1; }
