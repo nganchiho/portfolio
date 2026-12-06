@@ -53,7 +53,7 @@ export const interests = [
 
 export const favourites = [
   { name: "game", note: "Elden Ring" },
-  { name: "song", note: "Lost in Space (acoustic) by Derivakat" },
+  { name: "songs", note: "Lost in Space (acoustic) by Derivakat, Viva la Vida by Coldplay" },
 ];
 
 export const liftGoals = [
