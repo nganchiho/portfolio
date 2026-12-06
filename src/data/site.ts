@@ -109,6 +109,21 @@ export const photos = [
     alt: "Orange and pink sunset seen past an aircraft wing",
     caption: "Sunset from the window seat",
   },
+  {
+    src: "/photos/melbourne-aerial.jpg",
+    alt: "Aerial view of Melbourne's suburbs and coastline with sunlight breaking through clouds",
+    caption: "Flying into Melbourne",
+  },
+  {
+    src: "/photos/melbourne-beach.jpg",
+    alt: "Sandy beach and calm sea under a bright, cloudy sky",
+    caption: "Beach day in Melbourne",
+  },
+  {
+    src: "/photos/kangaroo.jpg",
+    alt: "Hand petting a young kangaroo",
+    caption: "Made a friend in Australia",
+  },
 ];
 
 export const education = [
